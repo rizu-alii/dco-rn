@@ -26,7 +26,7 @@ export default function DashboardScreen() {
   const { colors } = useAppTheme();
 
   return (
-    <AppScreen title="Welcome, Alex!" subtitle="Let’s make today productive">
+    <AppScreen title="Welcome, Sabahat!" subtitle="Let’s make today productive">
       <View
         className="rounded-2xl p-5 mb-6"
         style={{ backgroundColor: colors.card, borderColor: colors.border, borderWidth: 1 }}
@@ -38,11 +38,11 @@ export default function DashboardScreen() {
         </Text>
         <View className="flex-row">
           <View className="flex-1">
-            <Text className="text-xs font-space mb-1" style={{ color: colors.subtleText }}>Active Applications</Text>
+            <Text className="text-xs font-space mb-1" style={{ color: colors.subtleText }}>Applications</Text>
             <Text className="text-xl font-space-bold" style={{ color: colors.text }}>09</Text>
           </View>
           <View className="flex-1">
-            <Text className="text-xs font-space mb-1" style={{ color: colors.subtleText }}>Pending Reviews</Text>
+            <Text className="text-xs font-space mb-1" style={{ color: colors.subtleText }}>Pending</Text>
             <Text className="text-xl font-space-bold" style={{ color: colors.text }}>04</Text>
           </View>
           <View className="flex-1">
